@@ -1,0 +1,65 @@
+# Pastas de trabalho / temporarias
+tmp/
+output/
+.chart-data-*/
+
+# Resultados de experimentos (regeneraveis)
+resultados_ml/
+resultados_operacionais/
+planejamento_tcc/public_live_*/
+planejamento_tcc/public_only_*/
+planejamento_tcc/resultados_63/
+planejamento_tcc/auditoria_cicddos2019/
+
+# Artigo: manter so o final; zips de material suplementar e versoes antigas ficam fora
+planejamento_tcc/artigo/*.zip
+planejamento_tcc/artigo/*
+!planejamento_tcc/artigo/ArtigoCientificoFinal_CICDDoS2019_final_com_apendice.docx
+
+# Apresentacao: manter so a revisada
+planejamento_tcc/apresentacao/*
+!planejamento_tcc/apresentacao/Apresentacao_TCC_Matheus_Montovaneli_Revisada.pptx
+!planejamento_tcc/apresentacao/Apresentacao_TCC_Matheus_Montovaneli_Revisada/
+
+# Dados e binarios pesados (datasets, capturas, logs, modelos)
+*.csv
+*.tsv
+*.log
+*.pcap
+*.pcapng
+*.bin
+*.zip
+*.gz
+*.tar
+*.jar
+*.so
+*.wav
+*.body
+*.png
+*.json
+*.pkl
+*.joblib
+*.parquet
+
+# Python / ambiente
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Outros
+.cbmignore
+.claude/
+Thumbs.db
+
+# Saidas de execucao
+*.ready
+*.txt
+!requirements*.txt
+*.jsonl
+planejamento_tcc/**/resultados/
+planejamento_tcc/**/operacional_*/
+planejamento_tcc/dados_experimento/project_*/
+
+# Planejamento (artigo, apresentacao e scripts de geracao) fica fora
+planejamento_tcc/
